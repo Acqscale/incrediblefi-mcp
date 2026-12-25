@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.incrediblefi/loan-marketplace",
+  "title": "IncredibleFi — Personal Loan Marketplace",
+  "description": "IncredibleFi connects you with loan options and is not a lender.",
+  "version": "1.0.3",
+  "websiteUrl": "https://www.incrediblefi.com",
+  "repository": {
+    "url": "https://github.com/Acqscale/incrediblefi-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.incrediblefi.com/mcp"
+    }
+  ]
+}
